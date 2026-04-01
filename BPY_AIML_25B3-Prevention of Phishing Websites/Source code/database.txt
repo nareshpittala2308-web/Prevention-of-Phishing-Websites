@@ -1,0 +1,16 @@
+create database Phishing;
+use Phishing;
+
+create table signup(username varchar(40) primary key,
+password varchar(40),
+emailID varchar(60),
+phone_no varchar(15),
+residence_address varchar(50));
+
+create table balance(username varchar(50),
+Transaction_amount double,
+Transaction_type varchar(30),
+transaction_date varchar(30));
+
+
+
